@@ -1,4 +1,4 @@
-# SplitFlow (Fairshare)
+# SplitFlow 
 
 A MERN personal finance tracker and group bill splitter with receipt scanning (Gemini Vision OCR), greedy debt simplification, category budgets, CSV export, and dual-token authentication with email OTP verification.
 
